@@ -25,8 +25,9 @@ Honor the user's choice of models, effort, or a solo review. Give the reviewer
 the PR, pinned commits, requirements, read-only rules, and checks below.
 Tell them to work alone. Keep your findings separate until both passes finish.
 
-If a reviewer is unavailable, use only an approved fallback and disclose the switch.
-If only one review ran, say so. Respect any explicit requirement to wait for a second.
+Ask before switching models unless the user already approved the alternative.
+Report any switch. Say if only one review ran. If the user requires a second
+review, wait for it.
 
 ## Check correctness, then simplicity
 

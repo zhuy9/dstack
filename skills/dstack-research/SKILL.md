@@ -16,16 +16,16 @@ description: Investigate a question, compare hypotheses, or verify a claim using
 
 - Answer narrow questions directly. For independent studies, prioritize the
   ones that could invalidate the rest. Run only the requested round.
-- When available and authorized, use separate threads for studies worth
-  revisiting and short-lived agents for focused checks. Honor model and effort
-  choices. Only switch to an approved fallback and disclose the change.
+- If the tool supports it and the user agrees, use separate threads for studies
+  worth revisiting and short-lived agents for focused checks.
+- Honor the user's choice of models and effort. Ask before switching models
+  unless the user already approved the alternative. Report any switch.
   If working solo, say so when independence matters.
 - Give each researcher a self-contained question, inputs, constraints, and
   evidence to return. Keep other researchers' conclusions out of the brief.
   Ask them to work independently without spawning more agents.
-- A research assistant can check data quality or reproduce a key result.
-  Keep shared downloads and rate limits under one owner's control. Reuse local
-  data first. Give parallel writers separate output paths.
+- Reuse local data first. Put one agent in charge of shared downloads and rate
+  limits. Give each writer a separate place to save results.
 - Respect access limits. Keep private material out of public searches.
   Get permission before paid or bulk collection, commits, or changes to live systems.
 
@@ -34,7 +34,7 @@ description: Investigate a question, compare hypotheses, or verify a claim using
 - Trace important claims to sources, code, or reproducible results. Check dates,
   definitions, missing data, and whether the comparison uses the same baseline.
 - For experiments, decide how to judge success before tuning. Separate exploration
-  from validation. Check whether information was available at decision time.
+  from validation. When replaying past decisions, use only what was known then.
 - Verify the finding most likely to change the decision. Reproduce it when
   possible. If studies disagree, explain which assumption drives the difference
   or leave it open. Agreement alone doesn't prove a claim.

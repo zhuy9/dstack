@@ -9,15 +9,15 @@ description: Implement a feature, bug fix, or ticket in small, tested steps with
 
 - Read the repo instructions, check the current branch and local changes, and
   trace the affected code. Keep unrelated work intact.
-- Read the linked ticket and comments, using Linear when available. If the
-  ticket is the only brief and you can't access it, ask for the text.
-- Map each requirement to the affected apps or variants and a way to verify it.
+- Use the project's issue tracker to read the linked ticket and comments.
+  If the ticket is the only brief and you can't access it, ask for the text.
+- For each requirement, check what it affects and how to test it.
   Call out what's already covered. If the work would cover only part of the
   request or needs a product decision, settle that before editing.
 - State the smallest plan that works. For a risky change, ask an independent
   reviewer to challenge the plan before coding when available.
 
-## Build and review each milestone
+## Build and review each step
 
 1. Confirm the target branch. Follow the repo's branch and worktree rules.
    For a bug, reproduce it first. For a feature, define an observable result.
@@ -33,18 +33,18 @@ description: Implement a feature, bug fix, or ticket in small, tested steps with
    only preferences remain. If reviews keep circling, report the disagreement
    with evidence instead of growing the diff.
 
-Honor the user's choice of models, effort, and solo work. Only switch to an
-approved fallback and disclose the change. If a required review can't run,
-pause at that step. Label any self-review clearly.
+Honor the user's choice of models, effort, and solo work. Ask before switching
+models unless the user already approved the alternative. Report any switch.
+If a required review can't run, pause there. Label any self-review clearly.
 
 ## Finish at the requested point
 
 - Default to local changes. Get explicit permission for ticket updates, commits,
   pushes, PRs, merges, and deployments. Honor permission already given.
-  A local commit on main doesn't imply a push. A draft PR stops before merge.
+  Permission to commit doesn't include pushing. A draft PR stops before merge.
 - For an authorized draft PR, check the base and existing PRs first. Use `gh`
   to open or update the draft. Explain the problem, the fix, and how you tested it.
 - Report the result, checks run, and any unmet requirements in short bullets.
-  For longer jobs, leave a checkpoint in the thread or existing plan after each
-  milestone. Include what passed, what's pending, and where to resume.
+  For longer jobs, note what passed, what's pending, and where to resume
+  in the thread or existing plan after each step.
   Recheck the working tree and remote state before repeating a delivery step.
