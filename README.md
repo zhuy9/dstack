@@ -1,44 +1,49 @@
 # dstack
 
-A second opinion on your pull request, with a check for code you can leave out.
+Three small skills for coding agents. Use them separately or take a question
+from research to a reviewed change.
 
-[**dstack-review**](skills/dstack-review/SKILL.md) checks the actual PR, even if you're
-working on another branch. It gives you short comments you can paste into GitHub.
-It never posts them or changes your checkout.
+| Skill | What it does |
+| --- | --- |
+| [dstack-review](skills/dstack-review/SKILL.md) | Checks a GitHub PR for bugs and unnecessary complexity. Gives you comments to paste. |
+| [dstack-develop](skills/dstack-develop/SKILL.md) | Turns a task into small, tested changes and reviews the result. |
+| [dstack-research](skills/dstack-research/SKILL.md) | Checks competing explanations against the evidence and recommends a next step. |
 
 ## Install
 
-You'll need [GitHub CLI](https://cli.github.com/) signed in with access to the repo
-and Node.js for the [skills installer](https://github.com/vercel-labs/skills).
+You'll need Node.js for the [skills installer](https://github.com/vercel-labs/skills).
+For GitHub work, sign in with [GitHub CLI](https://cli.github.com/).
 
 ```sh
-npx skills add zhuy9/dstack -g --skill dstack-review
+npx skills add zhuy9/dstack -g
 ```
 
-Pick your agents. The `-g` flag makes the skill available across projects.
+Pick the skills and agents you want. The `-g` flag installs them across projects.
 In T3 Code, run **Restart agent session** from the command palette.
 
-## Review a PR
+## Try it
 
-Use a number in the current repo or paste a full GitHub PR URL.
+- **Review** — `$dstack-review 123` in the current repo, or use a full PR URL.
+  The review stays private. It never posts or changes your checkout.
+- **Develop** — `$dstack-develop Fix the duplicate receipt bug. Keep it local.`
+  If you want a draft PR, say so and name the base branch.
+- **Research** — `$dstack-research Would caching help? Check our logs first.`
+  You get a recommendation before anyone changes the code.
 
-- **Codex** — `$dstack-review 123`
-- **Claude Code** — `/dstack-review 123`
-- **Gemini CLI** — `Use dstack-review on PR #123`
+These examples use Codex. In Claude Code, use `/dstack-review 123`.
+In Gemini CLI, try `Use dstack-review on PR #123`.
 
-The agent checks for bugs and asks what could be simpler without changing behavior.
-It checks existing comments so you don't repeat someone else's feedback.
+## Choose who helps
 
-## Choose a reviewer
-
-Your current agent leads the review. If it can delegate, it asks for a second
-independent pass. It tells you when only one pass ran.
+Your current agent leads. When it can delegate, it can bring in a second
+reviewer or split independent research questions across agents.
 
 - `$dstack-review 123 with Gemini as the second reviewer`
+- `$dstack-develop Fix the import timeout. Use Claude to implement and Codex to review.`
 - `$dstack-review 123 solo`
 
 Keep your usual model choices in your agent's personal instructions.
-You can override them in the prompt. Cross-provider reviews depend on your agent.
+Override them in the prompt. Cross-provider work depends on your agent.
 
 ## Contributing
 
