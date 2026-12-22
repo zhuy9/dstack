@@ -40,4 +40,9 @@ independent pass. It tells you when only one pass ran.
 Keep your usual model choices in your agent's personal instructions.
 You can override them in the prompt. Cross-provider reviews depend on your agent.
 
+## Contributing
+
+Use [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
+Keep the subject short, like `feat: add a research skill` or `fix(review): flag stale findings`.
+
 Inspired by [pstack](https://github.com/backnotprop/pstack) and [tstack](https://github.com/t3dotgg/tstack).
