@@ -20,6 +20,7 @@ npx skills add zhuy9/dstack -g
 
 Pick the skills and agents you want. The `-g` flag installs them across projects.
 In T3 Code, run **Restart agent session** from the command palette.
+See [Using dstack with T3 Code](docs/t3-code.md) for examples of coordinating work across threads.
 
 ## Try it
 
